@@ -20,9 +20,17 @@ http://elclubdelautodidacta.es/wp/2013/01/python-el-calificador-de-ambito-nonloc
 
 http://elclubdelautodidacta.es/wp/2012/09/python-el-sagrado-misterio-de-la-inmutabilidad/
 
+## None value in python comparing with other languajes:
+
+http://www.pythoncentral.io/python-null-equivalent-none/
+
 ## Classes and method super in python: Examples and exceptions:
 
 http://miradadelgolem.blogspot.com.ar/2014/02/python-exquisite-ii_24.html
+
+## Awesome resources interactives for learning python and others: This is a future of code education
+
+http://interactivepython.org
 
 
 ## Pure and deep javascript remplace to jquery: Por que invertir todo a javascript?
